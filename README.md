@@ -6,7 +6,7 @@
 
 Your semesters, courses, lessons, exams and reviews in one Android app that works offline.
 
-**[⬇️ Download SPT 1.1.0 (APK, 23 MB)](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.0.apk)**
+**[⬇️ Download SPT 1.1.3 (APK, 23 MB)](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.3.apk)**
 
 Android 8.0 or newer · Arabic and English · No account
 
@@ -55,7 +55,7 @@ Every change is listed in the app under **AI changes**, where you can undo it. T
 
 ### Install
 
-1. On your phone, [download the APK](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.0.apk).
+1. On your phone, [download the APK](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.3.apk).
 2. Open the file. If Android asks, allow your browser to install apps.
 3. Tap **Install**.
 
@@ -76,7 +76,7 @@ All versions are in the [`releases`](https://github.com/Mkamkally/release-STD/tr
 
 | | SHA-256 |
 |---|---|
-| `SPT-v1.1.0.apk` | `ebe68c5bfded3762b7d27b2760e5b31694839a23839cb3f2a3204cb471237fec` |
+| `SPT-v1.1.3.apk` | `4a788e2615b8cd9d9cced7931a4b674f06e7a6ec600869889ba74cd45fcd788f` |
 | Signing certificate | `1c8ca3765d87fe297fda6cdb76f337cb18b3754cbe7664a70a8b60c4a199d388` |
 
 ---
@@ -87,7 +87,7 @@ All versions are in the [`releases`](https://github.com/Mkamkally/release-STD/tr
 
 **متتبّع التقدم الدراسي (SPT)** تطبيق أندرويد يجمع فصولك الدراسية وموادك ودروسك وامتحاناتك ومراجعاتك في مكان واحد، ويعمل دون إنترنت.
 
-**[⬇️ تنزيل SPT 1.1.0 ‏(APK، ‏23 ميغابايت)](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.0.apk)**
+**[⬇️ تنزيل SPT 1.1.3 ‏(APK، ‏23 ميغابايت)](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.3.apk)**
 
 يعمل على أندرويد 8.0 أو أحدث، بالعربية والإنجليزية، ودون حساب.
 
@@ -128,7 +128,7 @@ All versions are in the [`releases`](https://github.com/Mkamkally/release-STD/tr
 
 ### التثبيت
 
-1. [نزّل ملف APK](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.0.apk) على هاتفك.
+1. [نزّل ملف APK](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.3.apk) على هاتفك.
 2. افتح الملف. إذا طلب أندرويد الإذن، فاسمح للمتصفح بتثبيت التطبيقات.
 3. اضغط **تثبيت**.
 
