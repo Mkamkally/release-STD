@@ -69,7 +69,8 @@ All versions are in the [`releases`](https://github.com/Mkamkally/release-STD/tr
 - Your study data is stored on your phone. If Android backup is turned on, it may also be in your own Google backup.
 - Nothing is sent to the app's server until you link an AI. After that, it receives the names of your courses and lessons, your progress and reviews, your study time, your exams and your time zone, so that your AI can read them.
 - Your notes are never sent. A lecture file is shared only if you choose it: its text, and pictures of pages that have no text.
-- You can disconnect the AI or delete your data from the server at any time, from the app.
+- Once you start linking an AI, the server also counts your phone and keeps the time it last connected, so the developer knows how many phones use the link. The count holds no names and no study data.
+- You can disconnect the AI or delete your data from the server at any time, from the app. Deleting also removes your phone from the count.
 
 ### Check your download (optional)
 
@@ -141,7 +142,8 @@ All versions are in the [`releases`](https://github.com/Mkamkally/release-STD/tr
 - تُحفظ بياناتك الدراسية على هاتفك. وإذا كان النسخ الاحتياطي في أندرويد مفعّلاً، فقد توجد أيضاً في نسختك الاحتياطية لدى Google.
 - لا يُرسَل شيء إلى خادم التطبيق قبل أن تربط مساعداً ذكياً. بعد الربط تُرسَل أسماء موادك ودروسك، وتقدّمك ومراجعاتك، ووقت مذاكرتك، وامتحاناتك، ومنطقتك الزمنية، ليقرأها مساعدك.
 - لا تُرسَل ملاحظاتك أبداً. ولا يُرسَل من ملفات المحاضرات إلا ما تختاره أنت: نصه، وصور الصفحات التي لا نص لها.
-- يمكنك فصل المساعد أو حذف بياناتك من الخادم في أي وقت من داخل التطبيق.
+- عندما تبدأ ربط مساعد ذكي، يعدّ الخادم هاتفك أيضاً ويحفظ آخر وقت اتصل فيه، ليعرف المطوّر عدد الهواتف التي تستخدم الربط. لا يتضمن هذا العدد أي أسماء أو بيانات دراسية.
+- يمكنك فصل المساعد أو حذف بياناتك من الخادم في أي وقت من داخل التطبيق. وعند الحذف يُزال هاتفك من العدد أيضاً.
 
 ### التحقق من الملف (اختياري)
 
