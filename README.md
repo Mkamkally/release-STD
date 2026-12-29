@@ -6,7 +6,7 @@
 
 Your semesters, courses, lessons, exams and reviews in one Android app that works offline.
 
-**[⬇️ Download SPT 1.1.0 (APK, 23 MB)](https://github.com/Mkamkally/release-STD/releases/download/v1.1.0/SPT-v1.1.0.apk)**
+**[⬇️ Download SPT 1.1.0 (APK, 23 MB)](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.0.apk)**
 
 Android 8.0 or newer · Arabic and English · No account
 
@@ -55,13 +55,13 @@ Every change is listed in the app under **AI changes**, where you can undo it. T
 
 ### Install
 
-1. On your phone, [download the APK](https://github.com/Mkamkally/release-STD/releases/download/v1.1.0/SPT-v1.1.0.apk).
+1. On your phone, [download the APK](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.0.apk).
 2. Open the file. If Android asks, allow your browser to install apps.
 3. Tap **Install**.
 
 Android may warn you because the app does not come from Google Play. To update later, install the newer APK over the old one, and your data stays. Do not uninstall first, because that deletes your data.
 
-All versions are on the [Releases page](https://github.com/Mkamkally/release-STD/releases).
+All versions are in the [`releases`](https://github.com/Mkamkally/release-STD/tree/main/releases) folder.
 
 ### Privacy
 
@@ -86,7 +86,7 @@ All versions are on the [Releases page](https://github.com/Mkamkally/release-STD
 
 **متتبّع التقدم الدراسي (SPT)** تطبيق أندرويد يجمع فصولك الدراسية وموادك ودروسك وامتحاناتك ومراجعاتك في مكان واحد، ويعمل دون إنترنت.
 
-**[⬇️ تنزيل SPT 1.1.0 ‏(APK، ‏23 ميغابايت)](https://github.com/Mkamkally/release-STD/releases/download/v1.1.0/SPT-v1.1.0.apk)**
+**[⬇️ تنزيل SPT 1.1.0 ‏(APK، ‏23 ميغابايت)](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.0.apk)**
 
 يعمل على أندرويد 8.0 أو أحدث، بالعربية والإنجليزية، ودون حساب.
 
@@ -127,13 +127,13 @@ All versions are on the [Releases page](https://github.com/Mkamkally/release-STD
 
 ### التثبيت
 
-1. [نزّل ملف APK](https://github.com/Mkamkally/release-STD/releases/download/v1.1.0/SPT-v1.1.0.apk) على هاتفك.
+1. [نزّل ملف APK](https://github.com/Mkamkally/release-STD/raw/main/releases/SPT-v1.1.0.apk) على هاتفك.
 2. افتح الملف. إذا طلب أندرويد الإذن، فاسمح للمتصفح بتثبيت التطبيقات.
 3. اضغط **تثبيت**.
 
 قد يعرض أندرويد تحذيراً لأن التطبيق ليس من متجر Google Play. للتحديث لاحقاً، ثبّت الملف الأحدث فوق القديم وستبقى بياناتك. لا تحذف التطبيق أولاً، لأن حذفه يمحو بياناتك.
 
-تجد جميع الإصدارات في [صفحة الإصدارات](https://github.com/Mkamkally/release-STD/releases).
+تجد جميع الإصدارات في [مجلد الإصدارات](https://github.com/Mkamkally/release-STD/tree/main/releases).
 
 ### الخصوصية
 
